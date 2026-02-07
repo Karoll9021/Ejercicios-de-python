@@ -1,0 +1,5 @@
+m = float(input("Valor matrícula: "))
+print("Cuota 1:", m*0.40)
+print("Cuota 2:", m*0.25)
+print("Cuota 3:", m*0.20)
+print("Cuota 4:", m*0.15)
